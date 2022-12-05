@@ -1,5 +1,3 @@
-User stories:
-
 - Product list
   - As a customer, I want to see a list of products, so I can quickly view products, instead of having to look at each in detail.
 - Product search
