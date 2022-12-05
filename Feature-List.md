@@ -1,7 +1,8 @@
 Feature list:
 
-- User accounts and sessions
-
+## 1. User accounts and sessions
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
 
 - Product list
 
