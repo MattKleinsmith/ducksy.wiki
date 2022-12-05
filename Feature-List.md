@@ -1,7 +1,18 @@
 Feature list:
 
-- [ ] Product list
-- [ ] Product search
-- [ ] Product details
-- [ ] Reviews
-- [ ] Shopping cart
+- User accounts and sessions
+
+
+- Product list
+
+
+- Product search
+
+
+- Product details
+
+
+- Reviews
+
+
+- Shopping cart
