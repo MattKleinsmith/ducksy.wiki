@@ -496,6 +496,23 @@ Body:
 </details>
 
 <details>
+<summary style="font-size: 18px; font-weight: 500">UPDATE: Edit a review: <code>PATCH /api/reviews/:review_id</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+  "rating": 4.0
+  "review": "It is cute. Edit: It shrunk a lot in the wash."
+}
+```
+
+</details>
+
+<details>
 <summary style="font-size: 18px; font-weight: 500">DELETE: Delete a review: <code>DELETE /api/reviews/:review_id</code></summary><br>
 
 Response
