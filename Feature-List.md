@@ -7,12 +7,18 @@ Feature list:
 * Logged out users are redirected to the landing page.
 
 ## 2. Product list
+* Users can view all products with pagination.
+* Logged in users can add products to product list.
+* Authorized in users can update products in product list.
+* Authorized in users can delete products from product list.
 
 
 ## 3. Product search
+* Users can search products using keywords
 
 
 ## 4. Product details
+*
 
 
 ## 5. Reviews
