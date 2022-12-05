@@ -4,16 +4,16 @@ Feature list:
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 
-- Product list
+## 2. Product list
 
 
-- Product search
+## 3. Product search
 
 
-- Product details
+## 4. Product details
 
 
-- Reviews
+## 5. Reviews
 
 
 - Shopping cart
