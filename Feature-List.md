@@ -15,5 +15,4 @@ Feature list:
 
 ## 5. Reviews
 
-
-- Shopping cart
+## 6. Shopping cart
