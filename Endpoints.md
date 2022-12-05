@@ -24,7 +24,7 @@ Content-Type: "application/json",
 Body:
 {
   "id": 1,
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "profile_picture_url": "john.png"
 }
@@ -75,7 +75,7 @@ Content-Type: "application/json",
 Body:
 {
   "id": 1,
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "profile_picture_url": "john.png"
 }
@@ -114,7 +114,7 @@ Request:
 Content-Type: "application/json",
 Body:
 {
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "password": "secret password"
 }
@@ -130,7 +130,7 @@ Content-Type: "application/json",
 Body:
 {
   "id": 1,
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "profile_picture_url": "john.png"
 }
@@ -164,7 +164,7 @@ Body:
   "statusCode": 400,
   "errors": {
     "email": "Invalid email",
-    "first_name": "First name is required",
+    "display_name": "Display name is required",
   }
 }
 ```
@@ -197,7 +197,7 @@ Content-Type: "application/json",
 Body:
 {
   "id": 1,
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "profile_picture_url": "new_john.png"
 }
@@ -372,7 +372,7 @@ Content-Type: "application/json",
 Body:
 {
   "id": 1,
-  "first_name": "John",
+  "display_name": "John",
   "email": "john.smith@gmail.com",
   "profile_picture_url": "new_john.png"
 }
