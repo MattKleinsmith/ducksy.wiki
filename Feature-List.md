@@ -30,3 +30,7 @@ Feature list:
 * Authorized users can delete review(s).
 
 ## 6. Shopping cart
+* Users can view the shopping cart.
+* Users can add products to shopping cart.
+* Users can checkout as guests.
+* Users can checkout as a logged in user.
