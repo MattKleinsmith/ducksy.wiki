@@ -9,8 +9,8 @@ Feature list:
 ## 2. Product list
 * Users can view all products with pagination.
 * Logged in users can add products to product list.
-* Authorized in users can update products in product list.
-* Authorized in users can delete products from product list.
+* Authorized users can update products in product list.
+* Authorized users can delete products from product list.
 
 
 ## 3. Product search
@@ -18,9 +18,15 @@ Feature list:
 
 
 ## 4. Product details
-*
+* Users can view product details.
+* Authorized users can update product detail.
+* Authorized users can delete product detail.
 
 
 ## 5. Reviews
+* Users can view product reviews.
+* Authorized users can add review(s).
+* Authorized users can update review(s).
+* Authorized users can delete review(s).
 
 ## 6. Shopping cart
