@@ -1,12 +1,3 @@
-## API documentation
-
-- [Sessions](#sessions)
-- [Users](#users)
-- [Products](#products)
-- [Reviews](#reviews)
-- [Product images](#product-images)
-- [Review images](#review-images)
-
 ## User sessions
 
 <details>
