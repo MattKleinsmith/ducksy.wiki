@@ -36,4 +36,15 @@ As a shop owner, I want customers to be able to review my products, so other cus
 As a customer, I want to be able to review the products that purchased and have option to add images to support my statements.
 
 ## Shopping cart
+
+![image](https://user-images.githubusercontent.com/8968171/205996712-e37ff328-ee93-42a5-b03c-5a9c617e7981.png)
+
 As a customer, I want to be able to place things in my shopping card, and when I change my mind, I will be able to remove the item I don't want out of the cart. I also want to see the total price every time new item added.
+
+Acceptance criteria:
+* Preview image of product
+* Product name, price, rating, description
+* Product quantity
+* Total
+* Proceed to check out button
+* Order confirmation, with order number
