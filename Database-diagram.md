@@ -1,2 +1,51 @@
-![image](https://user-images.githubusercontent.com/8968171/205771279-f6532d04-defb-4bde-ba4d-7011450f6974.png)
+![image](https://user-images.githubusercontent.com/8968171/205776492-caadc781-4664-4ace-a80a-52f1bc3d6078.png)
+g)
 
+# Constraints
+
+## users
+
+| Column | Constraints |
+| --- | ----------- |
+| display_name | NOT NULL |
+| email | UNIQUE, NOT NULL |
+| password_hash | NOT NULL |
+
+## products
+
+| Column | Constraints |
+| --- | ----------- |
+| user_id | NOT NULL, FOREIGN KEY |
+| name | NOT NULL |
+| price | NOT NULL |
+
+## product_images
+
+| Column | Constraints |
+| --- | ----------- |
+| product_id | NOT NULL, FOREIGN KEY |
+| url | NOT NULL |
+| preview | NOT NULL |
+
+## reviews
+
+| Column | Constraints |
+| --- | ----------- |
+| user_id | NOT NULL, FOREIGN KEY |
+| product_id | NOT NULL, FOREIGN KEY |
+| rating | NOT NULL |
+| review | NOT NULL |
+
+## review_images
+
+| Column | Constraints |
+| --- | ----------- |
+| review_id | NOT NULL, FOREIGN KEY |
+| url | NOT NULL |
+
+## All tables
+
+| Column | Constraints |
+| --- | ----------- |
+| created_at | NOT NULL |
+| updated_at | NOT NULL |
