@@ -31,7 +31,7 @@
 | Column | Constraints |
 | --- | ----------- |
 | product_id| NOT NULL, FOREIGN KEY |
-| categiry_id | NOT NULL, FOREIGN KEY |
+| category_id | NOT NULL, FOREIGN KEY |
 
 ## categories
 
