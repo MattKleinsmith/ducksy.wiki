@@ -739,6 +739,19 @@ Body:
            price: 17.99
          }
        ]
+    },
+    {
+      "order_id": 5,
+      "order_details": [
+         {
+           product_id: 11,
+           price: 4.99
+         },
+         {
+           product_id: 22,
+           price: 24.99
+         }
+       ]
     }
   ]
 }
