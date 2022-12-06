@@ -323,7 +323,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get products owned by category name: <code>GET /api/products/category/:category_name</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">READ: Get products by category name: <code>GET /api/products/category/:category_name</code></summary><br>
 
 Response
 
