@@ -8,7 +8,7 @@
 | Column | Constraints |
 | --- | ----------- |
 | display_name | NOT NULL |
-| email | UNIQUE, NOT NULL |
+| email | NOT NULL, UNIQUE |
 | password_hash | NOT NULL |
 
 ## products
