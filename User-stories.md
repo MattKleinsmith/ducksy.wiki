@@ -36,6 +36,7 @@ Acceptance criteria:
 ![image](https://user-images.githubusercontent.com/8968171/205997086-1873de6d-75da-475e-9633-f03b587cb4a3.png)
 
 As a shop owner, I want customers to be able to review my products, so other customers can see how good they are, and so I can receive feedback.
+
 As a customer, I want to be able to review the products that purchased and have option to add images to support my statements.
 
 * A customer is able to rate their purchase
