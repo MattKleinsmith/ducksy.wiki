@@ -715,7 +715,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Read orders for a user: <code>GET /api/orders/current</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">READ: Get current user's orders: <code>GET /api/orders/current</code></summary><br>
 
 Only the user can see their own orders.
 
