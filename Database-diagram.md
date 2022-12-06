@@ -43,6 +43,20 @@
 | review_id | NOT NULL, FOREIGN KEY |
 | url | NOT NULL |
 
+## orders
+
+| Column | Constraints |
+| --- | ----------- |
+| user_id | NOT NULL, FOREIGN KEY |
+
+## order_item
+
+| Column | Constraints |
+| --- | ----------- |
+| order_id | NOT NULL, FOREIGN KEY |
+| product_id | NOT NULL, FOREIGN KEY |
+| price | NOT NULL |
+
 ## All tables
 
 | Column | Constraints |
