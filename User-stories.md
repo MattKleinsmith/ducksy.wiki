@@ -20,7 +20,16 @@ Acceptance criteria:
 * When a user clicks on a category, they see a list of products from that category
 
 ## Product details
+
+![image](https://user-images.githubusercontent.com/8968171/205996394-9fe20ec3-5a9f-49ac-b9e6-e658562e9dea.png)
+
 As a customer, I want to see a product details page, which includes more photos, and reviews so I can learn more about it and eventually purchase a particular product. 
+
+Acceptance criteria:
+* Photo selector
+* Product name, price, rating, description
+* Reviews
+* Add to cart
 
 ## Reviews
 As a shop owner, I want customers to be able to review my products, so other customers can see how good they are, and so I can receive feedback.
