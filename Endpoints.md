@@ -680,3 +680,35 @@ Body:
 ```
 
 </details>
+
+<br>
+
+## Orders
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">CREATE: Create an order: <code>POST /api/orders</code></summary><br>
+
+Request
+
+```javascript
+Content-Type: "application/json",
+Body:
+{
+    "user_id": 1,
+    "product_ids": [1, 3],
+}
+```
+---
+
+Response
+
+```javascript
+Status: 201,
+Content-Type: "application/json",
+Body:
+{
+  "order_id": 1,
+}
+```
+
+</details>
