@@ -39,6 +39,7 @@ As a shop owner, I want customers to be able to review my products, so other cus
 
 As a customer, I want to be able to review the products that purchased and have option to add images to support my statements.
 
+Acceptance criteria:
 * A customer is able to rate their purchase
 * A customer is able to describe their purchase
 * A customer is able to include an image for their purchase
