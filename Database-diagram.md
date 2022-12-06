@@ -1,5 +1,5 @@
 ![image](https://user-images.githubusercontent.com/8968171/205776492-caadc781-4664-4ace-a80a-52f1bc3d6078.png)
-g)
+
 
 # Constraints
 
