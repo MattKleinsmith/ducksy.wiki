@@ -712,3 +712,35 @@ Body:
 ```
 
 </details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Read orders for a user: <code>GET /api/orders/current</code></summary><br>
+
+Only the user can see their own orders.
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json"
+Body:
+{
+  orders: [
+    {
+      "order_id": 1,
+      "order_details": [
+         {
+           product_id: 1,
+           price: 7.99
+         },
+         {
+           product_id: 2,
+           price: 17.99
+         }
+       ]
+    }
+  ]
+}
+```
+
+</details>
