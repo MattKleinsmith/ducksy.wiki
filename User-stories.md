@@ -1,5 +1,13 @@
 ## Product list
+
+![image](https://user-images.githubusercontent.com/8968171/205994518-5622e788-1d09-4f13-b644-9b064cac4521.png)
+
 As a customer, I want to see a list of products, so I can quickly view products, instead of having to look at each in detail.
+
+Acceptance criteria:
+* A grid of product tiles, containing a preview image, product name, rating, and price.
+* When a user clicks a product tile, the product details component is loaded
+* The grid is scrollable
 
 ## Product search
 As a customer, I want to search for products, so I can browse through a list of relevant products that I'm looking for.
