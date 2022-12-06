@@ -9,8 +9,15 @@ Acceptance criteria:
 * When a user clicks a product tile, the product details component is loaded
 * The grid is scrollable
 
-## Product search
-As a customer, I want to search for products, so I can browse through a list of relevant products that I'm looking for.
+## Product categories
+
+![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
+
+As a customer, I want to search for products by category, so I can browse through a list of relevant products.
+
+Acceptance criteria:
+* A list of categories with representative images
+* When a user clicks on a category, they see a list of products from that category
 
 ## Product details
 As a customer, I want to see a product details page, which includes more photos, and reviews so I can learn more about it and eventually purchase a particular product. 
