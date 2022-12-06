@@ -9,6 +9,8 @@ Acceptance criteria:
 * When a user clicks a product tile, the product details component is loaded
 * The grid is scrollable
 
+---
+
 ## Product categories
 
 ![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
@@ -18,6 +20,8 @@ As a customer, I want to search for products by category, so I can browse throug
 Acceptance criteria:
 * A list of categories with representative images
 * When a user clicks on a category, they see a list of products from that category
+
+---
 
 ## Product details
 
@@ -31,6 +35,8 @@ Acceptance criteria:
 * Reviews
 * Add to cart
 
+---
+
 ## Reviews
 
 ![image](https://user-images.githubusercontent.com/8968171/205997086-1873de6d-75da-475e-9633-f03b587cb4a3.png)
@@ -43,6 +49,8 @@ Acceptance criteria:
 * A customer is able to rate their purchase
 * A customer is able to describe their purchase
 * A customer is able to include an image for their purchase
+
+---
 
 ## Shopping cart
 
