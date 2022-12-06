@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/8968171/205778885-8efee686-9a59-4b7f-b75a-986c6efb0585.png)
+![image](https://user-images.githubusercontent.com/8968171/205999912-cd0f7472-678d-4e53-a012-75975b37b004.png)
 
 # Constraints
 
@@ -25,6 +25,19 @@
 | product_id | NOT NULL, FOREIGN KEY |
 | url | NOT NULL |
 | preview | NOT NULL |
+
+## products_categories
+
+| Column | Constraints |
+| --- | ----------- |
+| product_id| NOT NULL, FOREIGN KEY |
+| categiry_id | NOT NULL, FOREIGN KEY |
+
+## categories
+
+| Column | Constraints |
+| --- | ----------- |
+| name | NOT NULL |
 
 ## reviews
 
