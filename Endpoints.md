@@ -240,7 +240,8 @@ Body:
   "user_id": 1,
   "name": "Lamb Plush"
   "price": 20.00,
-  "description": "Hand woven lamb plush."
+  "description": "Hand woven lamb plush.",
+  "categories": [1, 2]
 }
 ```
 
@@ -318,6 +319,33 @@ Body:
     ]
     }
     ```
+
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get products owned by category name: <code>GET /api/products/category/:category_name</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+  "Products": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Woven Holiday Tree"
+      "price": 112.57,
+      "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
+      "rating": 5.0,
+      "preview_image": "tree.png",
+      "categories": ["plush", "christmas"]
+    }
+  ]
+}
+```
 
 </details>
 
