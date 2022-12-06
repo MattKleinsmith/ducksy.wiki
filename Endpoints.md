@@ -688,13 +688,14 @@ Body:
 <details>
 <summary style="font-size: 18px; font-weight: 500">CREATE: Create an order: <code>POST /api/orders</code></summary><br>
 
+The user must be logged in. The user_id is inferred from the current session.
+
 Request
 
 ```javascript
 Content-Type: "application/json",
 Body:
 {
-    "user_id": 1,
     "product_ids": [1, 3],
 }
 ```
