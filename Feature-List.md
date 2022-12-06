@@ -13,8 +13,9 @@ Feature list:
 * Authorized users can delete products from product list.
 
 
-## 3. Product search
-* Users can search products using keywords
+## 3. Product categories
+* Users can search products by clicking on categories
+* Shop owners can categorize their products
 
 
 ## 4. Product details
