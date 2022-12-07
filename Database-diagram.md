@@ -74,4 +74,3 @@
 | Column | Constraints |
 | --- | ----------- |
 | created_at | NOT NULL |
-| updated_at | NOT NULL |
