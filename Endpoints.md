@@ -304,6 +304,7 @@ Body:
         "price": 112.57,
         "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
         "rating": 5.0,
+        "num_ratings": 10,
         "preview_image": "tree.png"
         },
         {
@@ -313,6 +314,7 @@ Body:
         "price": 7.00,
         "description": "Hand woven carrot plush."
         "rating": 5.0,
+        "num_ratings": 7,
         "preview_image": "carrot_plush.png"
         }
     ]
