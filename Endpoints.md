@@ -291,7 +291,7 @@ Body:
 
     Response
 
-    ```javascript
+```javascript
     Status: 200,
     Content-Type: "application/json",
     Body:
