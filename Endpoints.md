@@ -440,7 +440,7 @@ Body:
 {
   "user_id": 1,
   "product_id": 1,
-  "rating": 5.0
+  "rating": 5.0,
   "review": "It is cute."
 }
 ```
@@ -457,7 +457,7 @@ Body:
   "id": 3,
   "user_id": 1,
   "product_id": 1,
-  "rating": 5.0
+  "rating": 5.0,
   "review": "It is cute."
 }
 ```
@@ -498,14 +498,14 @@ Body:
       "id": 1,
       "user_id": 1,
       "product_id": 1,
-      "rating": 5.0
+      "rating": 5.0,
       "review": "It is soft."
     },
     {
       "id": 2,
       "user_id": 2,
       "product_id": 1,
-      "rating": 5.0
+      "rating": 5.0,
       "review": "It is colorful."
     },
   ]
@@ -524,7 +524,7 @@ Status: 200,
 Content-Type: "application/json",
 Body:
 {
-  "rating": 4.0
+  "rating": 4.0,
   "review": "It is cute. Edit: It shrunk a lot in the wash."
 }
 ```
