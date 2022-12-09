@@ -299,22 +299,22 @@ Body:
 "Products": [
     {
         "id": 1,
-        "user_id": 1,
+        "shop_id": 1,
         "name": "Woven Holiday Tree"
         "price": 112.57,
         "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
-        "rating": 5.0,
-        "num_ratings": 10,
+        "shop_rating": 5.0,
+        "num_shop_ratings": 700,
         "preview_image": "tree.png"
     },
     {
         "id": 1,
-        "user_id": 2,
+        "shop_id": 2,
         "name": "Carrot Plush"
         "price": 7.00,
         "description": "Hand woven carrot plush."
-        "rating": 5.0,
-        "num_ratings": 7,
+        "shop_rating": 5.0,
+        "num_shop_ratings": 100,
         "preview_image": "carrot_plush.png"
     }
 ]}
