@@ -63,7 +63,7 @@
 | customer_id | NOT NULL, FOREIGN KEY |
 | shop_id | NOT NULL, FOREIGN KEY |
 
-## order_item
+## order_items
 
 | Column | Constraints |
 | --- | ----------- |
