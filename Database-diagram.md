@@ -14,7 +14,7 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| user_id | NOT NULL, FOREIGN KEY |
+| shop_id | NOT NULL, FOREIGN KEY |
 | name | NOT NULL |
 | price | NOT NULL |
 
@@ -43,7 +43,8 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| user_id | NOT NULL, FOREIGN KEY |
+| author_id | NOT NULL, FOREIGN KEY |
+| shop_id | (allow null during development), FOREIGN KEY |
 | product_id | NOT NULL, FOREIGN KEY |
 | rating | NOT NULL |
 | review | NOT NULL |
@@ -59,7 +60,8 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| user_id | NOT NULL, FOREIGN KEY |
+| customer_id | NOT NULL, FOREIGN KEY |
+| shop_id | NOT NULL, FOREIGN KEY |
 
 ## order_item
 
