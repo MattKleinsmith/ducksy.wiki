@@ -438,7 +438,8 @@ Request
 Content-Type: "application/json",
 Body:
 {
-  "user_id": 1,
+  "author_id": 1,
+  "shop_id": 2,
   "product_id": 1,
   "rating": 5.0,
   "review": "It is cute."
@@ -455,7 +456,8 @@ Content-Type: "application/json",
 Body:
 {
   "id": 3,
-  "user_id": 1,
+  "author_id": 1,
+  "shop_id": 2,
   "product_id": 1,
   "rating": 5.0,
   "review": "It is cute."
@@ -497,7 +499,7 @@ Body:
     {
       "id": 1,
       "author_id": 1,
-      "shop_id: 2,
+      "shop_id": 2,
       "product_id": 1,
       "rating": 5.0,
       "review": "It is soft."
@@ -505,7 +507,7 @@ Body:
     {
       "id": 2,
       "author_id": 2,
-      "shop_id: 3,
+      "shop_id": 3,
       "product_id": 1,
       "rating": 5.0,
       "review": "It is colorful."
