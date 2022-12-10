@@ -6,7 +6,7 @@
 Request:
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
     "email": "john.smith@gmail.com"
@@ -111,7 +111,7 @@ Body:
 Request:
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "display_name": "John",
@@ -180,7 +180,7 @@ The user must be logged in to update their account.
 Request:
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "profile_picture_url": "new_john.png"
@@ -234,7 +234,7 @@ Body:
 Request
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "user_id": 1,
@@ -383,7 +383,7 @@ The user must be logged in to update their account.
 Request:
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "profile_picture_url": "new_john.png"
@@ -435,7 +435,7 @@ Body:
 Request
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "author_id": 1,
@@ -525,7 +525,7 @@ Response
 
 ```javascript
 Status: 200,
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
   "rating": 4.0,
@@ -562,7 +562,7 @@ Body:
 Request
 
 ```javascript
-Content-Type: "application/json",
+Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
     "product_id": 1,
