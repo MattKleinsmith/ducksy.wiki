@@ -43,7 +43,7 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| author_id | NOT NULL, FOREIGN KEY |
+| customer_id | NOT NULL, FOREIGN KEY |
 | shop_id | (allow null during development), FOREIGN KEY |
 | product_id | NOT NULL, FOREIGN KEY |
 | rating | NOT NULL |
