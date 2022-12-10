@@ -438,9 +438,6 @@ Request
 Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
-  "author_id": 1,
-  "shop_id": 2,
-  "product_id": 1,
   "rating": 5.0,
   "review": "It is cute."
 }
@@ -455,12 +452,7 @@ Status: 201,
 Content-Type: "application/json",
 Body:
 {
-  "id": 3,
-  "author_id": 1,
-  "shop_id": 2,
-  "product_id": 1,
-  "rating": 5.0,
-  "review": "It is cute."
+  "id": 3
 }
 ```
 
@@ -498,7 +490,7 @@ Body:
   "Reviews": [
     {
       "id": 1,
-      "author_id": 1,
+      "customer_id": 1,
       "shop_id": 2,
       "product_id": 1,
       "rating": 5.0,
@@ -506,7 +498,7 @@ Body:
     },
     {
       "id": 2,
-      "author_id": 2,
+      "customer_id": 2,
       "shop_id": 3,
       "product_id": 1,
       "rating": 5.0,
