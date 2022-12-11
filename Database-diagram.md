@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/8968171/206827021-2a823418-bd87-4271-90aa-1ad0b94c3ea8.png)
+![image](https://user-images.githubusercontent.com/8968171/206882409-cb201ca7-c193-4ac9-867c-cc255fdbe0dc.png)
 
 # Constraints
 
@@ -14,7 +14,7 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| shop_id | NOT NULL, FOREIGN KEY |
+| seller_id | NOT NULL, FOREIGN KEY |
 | name | NOT NULL |
 | price | NOT NULL |
 
@@ -43,8 +43,8 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| customer_id | NOT NULL, FOREIGN KEY |
-| shop_id | (allow null during development), FOREIGN KEY |
+| buyer_id | NOT NULL, FOREIGN KEY |
+| seller_id | (allow null during development), FOREIGN KEY |
 | product_id | NOT NULL, FOREIGN KEY |
 | rating | NOT NULL |
 | review | NOT NULL |
@@ -60,10 +60,10 @@
 
 | Column | Constraints |
 | --- | ----------- |
-| customer_id | NOT NULL, FOREIGN KEY |
-| shop_id | NOT NULL, FOREIGN KEY |
+| buyer_id | NOT NULL, FOREIGN KEY |
+| seller_id | NOT NULL, FOREIGN KEY |
 
-## order_items
+## orders_products
 
 | Column | Constraints |
 | --- | ----------- |
