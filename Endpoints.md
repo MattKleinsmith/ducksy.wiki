@@ -172,58 +172,6 @@ Body:
 
 </details>
 
-<details>
-<summary style="font-size: 18px; font-weight: 500">UPDATE: Update a user: <code>PATCH /api/users/:user_id</code></summary><br>
-
-The user must be logged in to update their account.
-
-Request:
-
-```javascript
-Content-Type: "application/x-www-form-urlencoded",
-Body:
-{
-  "profile_picture_url": "new_john.png"
-}
-```
-
-  ---
-
-Response:
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "id": 1,
-  "display_name": "John",
-  "email": "john.smith@gmail.com",
-  "profile_picture_url": "new_john.png"
-}
-```
-
-</details>
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a user: <code>DELETE /api/users/:user_id</code></summary><br>
-
-The user must be logged in to delete their account.
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "message": "Successfully deleted",
-  "statusCode": 200
-}
-```
-
-</details>
-
 <br>
 
 ## Products
@@ -285,6 +233,86 @@ Body:
   </details>
 
 </details>
+
+<details>
+    <summary style="font-size: 18px; font-weight: 500">READ: Get a product: <code>GET /api/products/:product_id</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+    {
+        "id": 1,
+        "shop_id": 1,
+        "name": "Woven Holiday Tree"
+        "price": 112.57,
+        "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
+        "shop_rating": 5.0,
+        "num_shop_ratings": 700,
+        "preview_image": "tree.png"
+    }
+}
+```
+
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">UPDATE: Update a product: <code>PUT /api/products/:product_id</code></summary><br>
+
+The user must be logged in to update their account.
+
+Request:
+
+```javascript
+Content-Type: "application/x-www-form-urlencoded",
+Body:
+{
+    description: "It's a good product"
+    name: "UPDATED_NAME"
+    preview_image: "null"
+    price: "4.55"
+}
+```
+
+  ---
+
+Response:
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+  "id": 1,
+  "display_name": "John",
+  "email": "john.smith@gmail.com",
+  "profile_picture_url": "new_john.png"
+}
+```
+
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a product: <code>DELETE /api/products/:product_id</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+  "message": "Successfully deleted",
+  "statusCode": 200
+}
+```
+
+</details>
+
+---
 
 <details>
     <summary style="font-size: 18px; font-weight: 500">READ: Get products: <code>GET /api/products</code></summary><br>
@@ -349,8 +377,48 @@ Body:
 
 </details>
 
+<br>
+
+
+
+
+## Product images
+
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get products owned by the current user: <code>GET /api/products/current</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">CREATE: Create an image for a product: <code>POST /api/products/:product_id/images</code></summary><br>
+
+Request
+
+```javascript
+Content-Type: "application/x-www-form-urlencoded",
+Body:
+{
+    "product_id": 1,
+    "url": "tree3.png",
+    "preview": false
+}
+```
+
+---
+
+Response
+
+```javascript
+Status: 201,
+Content-Type: "application/json",
+Body:
+{
+  "id": 3,
+  "product_id": 1,
+  "url": "tree3.png",
+  "preview": false
+}
+```
+
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get images of a product: <code>GET /api/products/:product_id/images</code></summary><br>
 
 Response
 
@@ -359,16 +427,19 @@ Status: 200,
 Content-Type: "application/json",
 Body:
 {
-  "Products": [
+  "Images": [
     {
       "id": 1,
-      "user_id": 1,
-      "name": "Woven Holiday Tree"
-      "price": 112.57,
-      "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
-      "rating": 5.0,
-      "preview_image": "tree.png"
-    }
+      "product_id": 1,
+      "url": "tree.png",
+      "preview": true
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "url": "tree2.png",
+      "preview": false
+    },
   ]
 }
 ```
@@ -376,43 +447,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">UPDATE: Update a product: <code>PUT /api/products/:product_id</code></summary><br>
-
-The user must be logged in to update their account.
-
-Request:
-
-```javascript
-Content-Type: "application/x-www-form-urlencoded",
-Body:
-{
-    description: "It's a good product"
-    name: "UPDATED_NAME"
-    preview_image: "null"
-    price: "4.55"
-}
-```
-
-  ---
-
-Response:
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "id": 1,
-  "display_name": "John",
-  "email": "john.smith@gmail.com",
-  "profile_picture_url": "new_john.png"
-}
-```
-
-</details>
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a product's image: <code>DELETE /api/products/:product_id</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a product's image: <code>DELETE /api/product_images/:product_image_id</code></summary><br>
 
 Response
 
@@ -424,6 +459,78 @@ Body:
   "message": "Successfully deleted",
   "statusCode": 200
 }
+```
+
+</details>
+
+<br>
+
+## Orders
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">CREATE: Create an order: <code>POST /api/orders</code></summary><br>
+
+The user must be logged in. The user_id is inferred from the current session.
+
+Request
+
+```javascript
+Content-Type: "application/json",
+Body:
+{
+    "product_ids": [1, 3],
+}
+```
+---
+
+Response
+
+```javascript
+Status: 201,
+Content-Type: "application/json",
+Body:
+{
+  "order_id": 1,
+}
+```
+
+</details>
+
+<br>
+
+## Order details
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get current user's purchases: <code>GET /api/order_details/current</code></summary><br>
+
+Only the user can see their own order details.
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json"
+Body:
+[
+  {
+    "order_id": 1,
+    "product_id": 2,
+    "seller_id": 1,
+    "price": 3.99
+  },
+  {
+    "order_id": 1,
+    "product_id": 3,
+    "seller_id": 1,
+    "price": 13.99
+  },
+  {
+    "order_id": 2,
+    "product_id": 1,
+    "seller_id": 2,
+    "price": 5.99
+  }
+]
 ```
 
 </details>
@@ -519,7 +626,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">UPDATE: Edit a review: <code>PATCH /api/reviews/:review_id</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">UPDATE: Edit a review: <code>PUT /api/reviews/:review_id</code></summary><br>
 Request
 
 ```javascript
@@ -551,89 +658,6 @@ Body:
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">DELETE: Delete a review: <code>DELETE /api/reviews/:review_id</code></summary><br>
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "message": "Successfully deleted",
-  "statusCode": 200
-}
-```
-
-</details>
-
-<br>
-
-## Product images
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">CREATE: Create an image for a product: <code>POST /api/products/:product_id/images</code></summary><br>
-
-Request
-
-```javascript
-Content-Type: "application/x-www-form-urlencoded",
-Body:
-{
-    "product_id": 1,
-    "url": "tree3.png",
-    "preview": false
-}
-```
-
----
-
-Response
-
-```javascript
-Status: 201,
-Content-Type: "application/json",
-Body:
-{
-  "id": 3,
-  "product_id": 1,
-  "url": "tree3.png",
-  "preview": false
-}
-```
-
-</details>
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get images of a product: <code>GET /api/products/:product_id/images</code></summary><br>
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "Images": [
-    {
-      "id": 1,
-      "product_id": 1,
-      "url": "tree.png",
-      "preview": true
-    },
-    {
-      "id": 2,
-      "product_id": 1,
-      "url": "tree2.png",
-      "preview": false
-    },
-  ]
-}
-```
-
-</details>
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a product's image: <code>DELETE /api/product_images/:product_image_id</code></summary><br>
 
 Response
 
@@ -723,76 +747,6 @@ Body:
   "message": "Successfully deleted",
   "statusCode": 200
 }
-```
-
-</details>
-
-<br>
-
-## Orders
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">CREATE: Create an order: <code>POST /api/orders</code></summary><br>
-
-The user must be logged in. The user_id is inferred from the current session.
-
-Request
-
-```javascript
-Content-Type: "application/json",
-Body:
-{
-    "product_ids": [1, 3],
-}
-```
----
-
-Response
-
-```javascript
-Status: 201,
-Content-Type: "application/json",
-Body:
-{
-  "order_id": 1,
-}
-```
-
-</details>
-
-## Order details
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get current user's purchases: <code>GET /api/order_details/current</code></summary><br>
-
-Only the user can see their own order details.
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json"
-Body:
-[
-  {
-    "order_id": 1,
-    "product_id": 2,
-    "seller_id": 1,
-    "price": 3.99
-  },
-  {
-    "order_id": 1,
-    "product_id": 3,
-    "seller_id": 1,
-    "price": 13.99
-  },
-  {
-    "order_id": 2,
-    "product_id": 1,
-    "seller_id": 2,
-    "price": 5.99
-  }
-]
 ```
 
 </details>
