@@ -376,7 +376,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">UPDATE: Update a product: <code>PATCH /api/products/:product_id</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">UPDATE: Update a product: <code>PUT /api/products/:product_id</code></summary><br>
 
 The user must be logged in to update their account.
 
@@ -386,7 +386,10 @@ Request:
 Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
-  "profile_picture_url": "new_john.png"
+    description: "It's a good product"
+    name: "UPDATED_NAME"
+    preview_image: "null"
+    price: "4.55"
 }
 ```
 
@@ -454,7 +457,7 @@ Body:
 {
   "id": 3,
   "buyer_id": 1,
-  "seller_id": 2, 
+  "seller_id": 2,
   "product_id": 1,
   "rating": 5.0,
   "review": "It is cute."
