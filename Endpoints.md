@@ -517,6 +517,16 @@ Body:
 
 <details>
 <summary style="font-size: 18px; font-weight: 500">UPDATE: Edit a review: <code>PATCH /api/reviews/:review_id</code></summary><br>
+Request
+
+```javascript
+Content-Type: "application/x-www-form-urlencoded",
+Body:
+{
+  "rating": 4.0,
+  "review": "It is cute. Edit: It shrunk a lot in the wash."
+}
+```
 
 Response
 
@@ -525,6 +535,10 @@ Status: 200,
 Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
+  "id": 1,
+  "buyer_id": 1,
+  "seller_id": 2,
+  "product_id": 1,
   "rating": 4.0,
   "review": "It is cute. Edit: It shrunk a lot in the wash."
 }
