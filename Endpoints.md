@@ -452,7 +452,12 @@ Status: 201,
 Content-Type: "application/json",
 Body:
 {
-  "id": 3
+  "id": 3,
+  "buyer_id": 1,
+  "seller_id": 2, 
+  "product_id": 1,
+  "rating": 5.0,
+  "review": "It is cute."
 }
 ```
 
