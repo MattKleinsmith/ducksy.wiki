@@ -760,10 +760,12 @@ Body:
 
 </details>
 
-<details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get current user's orders: <code>GET /api/orders/current</code></summary><br>
+## Order details
 
-Only the user can see their own orders.
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get current user's purchases: <code>GET /api/order_details/current</code></summary><br>
+
+Only the user can see their own order details.
 
 Response
 
@@ -771,36 +773,26 @@ Response
 Status: 200,
 Content-Type: "application/json"
 Body:
-{
-  orders: [
-    {
-      "order_id": 1,
-      "order_details": [
-         {
-           product_id: 1,
-           price: 7.99
-         },
-         {
-           product_id: 2,
-           price: 17.99
-         }
-       ]
-    },
-    {
-      "order_id": 5,
-      "order_details": [
-         {
-           product_id: 11,
-           price: 4.99
-         },
-         {
-           product_id: 22,
-           price: 24.99
-         }
-       ]
-    }
-  ]
-}
+[
+  {
+    "order_id": 1,
+    "product_id": 2,
+    "seller_id": 1,
+    "price": 3.99
+  },
+  {
+    "order_id": 1,
+    "product_id": 3,
+    "seller_id": 1,
+    "price": 13.99
+  },
+  {
+    "order_id": 2,
+    "product_id": 1,
+    "seller_id": 2,
+    "price": 5.99
+  }
+]
 ```
 
 </details>
