@@ -63,12 +63,13 @@
 | buyer_id | NOT NULL, FOREIGN KEY |
 | seller_id | NOT NULL, FOREIGN KEY |
 
-## orders_products
+## order_details
 
 | Column | Constraints |
 | --- | ----------- |
 | order_id | NOT NULL, FOREIGN KEY |
 | product_id | NOT NULL, FOREIGN KEY |
+| seller_id | NOT NULL, FOREIGN KEY |
 | price | NOT NULL |
 
 ## All tables
