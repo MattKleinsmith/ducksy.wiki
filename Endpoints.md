@@ -495,16 +495,16 @@ Body:
   "Reviews": [
     {
       "id": 1,
-      "customer_id": 1,
-      "shop_id": 2,
+      "buyer_id": 1,
+      "seller_id": 2,
       "product_id": 1,
       "rating": 5.0,
       "review": "It is soft."
     },
     {
       "id": 2,
-      "customer_id": 2,
-      "shop_id": 3,
+      "buyer_id": 2,
+      "seller_id": 3,
       "product_id": 1,
       "rating": 5.0,
       "review": "It is colorful."
