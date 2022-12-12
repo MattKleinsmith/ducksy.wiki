@@ -544,24 +544,34 @@ Status: 200,
 Content-Type: "application/json"
 Body:
 [
-  {
-    "order_id": 1,
-    "product_id": 2,
-    "seller_id": 1,
-    "price": 3.99
-  },
-  {
-    "order_id": 1,
-    "product_id": 3,
-    "seller_id": 1,
-    "price": 13.99
-  },
-  {
-    "order_id": 2,
-    "product_id": 1,
-    "seller_id": 2,
-    "price": 5.99
-  }
+    {
+        "order_id": 1,
+        "price": "28.0000000000",
+        "product": {
+            "description": "This straw is Personalized order and send me your name Personalized you want Write it down in this bags",
+            "id": 1,
+            "name": "60%Off customized straw bags Personalized WEDDING GUEST GIFT monogrammed bag bridal shower bags,custom beach bag,straw tote,embroidered bag",
+            "preview_image": "https://ducksybucket.s3.amazonaws.com/il_794xN.3099213156_rar7.jpg",
+            "price": "28.0000000000",
+            "seller_id": 1
+        },
+        "product_id": 1,
+        "seller_id": 1
+    },
+    {
+        "order_id": 1,
+        "price": "87.0000000000",
+        "product": {
+            "description": "Crossbody phone bag Milley is very suitable for daily casual wearing, office occasion, travel. Especially for travel - it's perfect for holding your phone, cards and passport. This style features and adjustable strap, magnetic closure and a pocket on a back panel.",
+            "id": 3,
+            "name": "Leather iPhone 12 13 case bag, wallet with card pocket, Gift for Her, Leather Phone Bag, Leather Accessories for her",
+            "preview_image": "https://ducksybucket.s3.amazonaws.com/il_794xN.3416025636_neol.jpg",
+            "price": "87.0000000000",
+            "seller_id": 1
+        },
+        "product_id": 3,
+        "seller_id": 1
+    }
 ]
 ```
 
