@@ -440,7 +440,7 @@ Body:
 ## Product categories
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get product categories <code>GET /api/categories</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">READ: Get product categories: <code>GET /api/categories</code></summary><br>
 
 Response
 
