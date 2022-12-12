@@ -350,32 +350,6 @@ Body:
 
 </details>
 
-<details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get products by category name: <code>GET /api/products/category/:category_name</code></summary><br>
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "Products": [
-    {
-      "id": 1,
-      "user_id": 1,
-      "name": "Woven Holiday Tree"
-      "price": 112.57,
-      "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
-      "rating": 5.0,
-      "preview_image": "tree.png",
-      "categories": ["plush", "christmas"]
-    }
-  ]
-}
-```
-
-</details>
 
 <br>
 
@@ -456,6 +430,67 @@ Body:
 {
   "message": "Successfully deleted",
   "statusCode": 200
+}
+```
+
+</details>
+
+## Product categories
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get product categories <code>GET /api/categories</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+[
+  {
+    "id": 1,
+    "name": "bag"
+  },
+  {
+    "id": 2,
+    "name": "wedding"
+  }
+]
+```
+
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get products of category: <code>GET /api/categories/:category_id/products</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+{
+  "Products": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "name": "Woven Holiday Tree"
+      "price": 112.57,
+      "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
+      "rating": 5.0,
+      "preview_image": "tree.png",
+      "categories": [
+          {
+            "id": 1,
+            "name": "bag"
+          },
+          {
+            "id": 2,
+            "name": "wedding"
+          }
+      ]
+    }
+  ]
 }
 ```
 
