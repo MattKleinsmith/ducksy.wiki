@@ -469,6 +469,8 @@ Response
 ```javascript
 Status: 200,
 Content-Type: "application/json",
+Params: 
+*categories: ['bag', 'gift']
 Body:
 [
     {
