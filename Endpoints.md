@@ -323,8 +323,7 @@ Response
 Status: 200,
 Content-Type: "application/json",
 Body:
-{
-"Products": [
+[
     {
         "id": 1,
         "shop_id": 1,
@@ -345,7 +344,7 @@ Body:
         "num_shop_ratings": 100,
         "preview_image": "carrot_plush.png"
     }
-]}
+]
 ```
 
 </details>
@@ -400,7 +399,7 @@ Response
 Status: 200,
 Content-Type: "application/json",
 Body:
-  [
+[
     {
       "id": 1,
       "product_id": 1,
@@ -413,7 +412,7 @@ Body:
       "url": "tree2.png",
       "preview": false
     },
-  ]
+]
 ```
 
 </details>
@@ -634,8 +633,7 @@ Response
 Status: 200,
 Content-Type: "application/json",
 Body:
-{
-  "Reviews": [
+[
     {
       "id": 1,
       "buyer_id": 1,
@@ -652,8 +650,7 @@ Body:
       "rating": 5.0,
       "review": "It is colorful."
     },
-  ]
-}
+]
 ```
 
 </details>
@@ -749,8 +746,7 @@ Response
 Status: 200,
 Content-Type: "application/json",
 Body:
-{
-  "Images": [
+[
     {
       "id": 1,
       "review_id": 1,
@@ -761,8 +757,7 @@ Body:
       "review_id": 2,
       "url": "other_tree_review_image.png",
     },
-  ]
-}
+]
 ```
 
 </details>
