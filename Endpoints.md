@@ -426,8 +426,7 @@ Response
 Status: 200,
 Content-Type: "application/json",
 Body:
-{
-  "Images": [
+  [
     {
       "id": 1,
       "product_id": 1,
@@ -441,7 +440,6 @@ Body:
       "preview": false
     },
   ]
-}
 ```
 
 </details>
