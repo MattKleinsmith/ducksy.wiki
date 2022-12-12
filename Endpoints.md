@@ -435,6 +435,8 @@ Body:
 
 </details>
 
+<br>
+
 ## Product categories
 
 <details>
