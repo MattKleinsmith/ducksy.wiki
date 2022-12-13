@@ -556,7 +556,8 @@ Body:
             "name": "60%Off customized straw bags Personalized WEDDING GUEST GIFT monogrammed bag bridal shower bags,custom beach bag,straw tote,embroidered bag",
             "preview_image": "https://ducksybucket.s3.amazonaws.com/il_794xN.3099213156_rar7.jpg",
             "price": "28.0000000000",
-            "seller_id": 1
+            "seller_id": 1, 
+            "seller_name": "Anna"
         },
         "product_id": 1,
         "seller_id": 1
@@ -573,7 +574,8 @@ Body:
             "seller_id": 1
         },
         "product_id": 3,
-        "seller_id": 1
+        "seller_id": 1,
+        "seller_name": "Anna"
     }
 ]
 ```
