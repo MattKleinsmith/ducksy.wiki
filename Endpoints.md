@@ -665,6 +665,18 @@ Body:
   }
 }
 ```
+<summary>Errors</summary><br>
+Authentication errors
+```javascript
+Status: 400,
+Content-Type: "application/json",
+Body:
+{
+    "errors": {
+        "message": "Buyer already left a review for this product"
+    }
+}
+```
 
 </details>
 </details>
