@@ -554,29 +554,59 @@ Body:
             "description": "This straw is Personalized order and send me your name Personalized you want Write it down in this bags",
             "id": 1,
             "name": "60%Off customized straw bags Personalized WEDDING GUEST GIFT monogrammed bag bridal shower bags,custom beach bag,straw tote,embroidered bag",
+            "num_seller_ratings": 3,
             "preview_image": "https://ducksybucket.s3.amazonaws.com/il_794xN.3099213156_rar7.jpg",
             "price": "28.0000000000",
-            "seller_id": 1, 
-            "seller_name": "Anna"
+            "seller": {
+                "display_name": "Anna",
+                "email": "email@email.com",
+                "id": 1,
+                "profile_picture": null
+            },
+            "seller_id": 1,
+            "seller_name": "Anna",
+            "seller_rating": 4.0
         },
         "product_id": 1,
+        "purchase_date": "Wed, 14 Dec 2022 16:12:27 GMT",
+        "seller": {
+            "display_name": "Anna",
+            "email": "email@email.com",
+            "id": 1,
+            "profile_picture": null
+        },
         "seller_id": 1
     },
     {
         "order_id": 1,
-        "price": "87.0000000000",
+        "price": "1000000000.0000000000",
         "product": {
-            "description": "Crossbody phone bag Milley is very suitable for daily casual wearing, office occasion, travel. Especially for travel - it's perfect for holding your phone, cards and passport. This style features and adjustable strap, magnetic closure and a pocket on a back panel.",
+            "description": "Human",
             "id": 3,
-            "name": "Leather iPhone 12 13 case bag, wallet with card pocket, Gift for Her, Leather Phone Bag, Leather Accessories for her",
-            "preview_image": "https://ducksybucket.s3.amazonaws.com/il_794xN.3416025636_neol.jpg",
-            "price": "87.0000000000",
-            "seller_id": 1
+            "name": "Jade - not for sale",
+            "num_seller_ratings": 3,
+            "preview_image": "https://ducksybucket.s3.amazonaws.com/e9d1ea9c-7b4d-11ed-b6d2-06db82a09bcc-Screen_Shot_2022-12-05_at_6.56.17_PM.png",
+            "price": "1000000000.0000000000",
+            "seller": {
+                "display_name": "Anna",
+                "email": "email@email.com",
+                "id": 1,
+                "profile_picture": null
+            },
+            "seller_id": 1,
+            "seller_name": "Anna",
+            "seller_rating": 5.0
         },
         "product_id": 3,
-        "seller_id": 1,
-        "seller_name": "Anna"
-    }
+        "purchase_date": "Wed, 14 Dec 2022 16:12:27 GMT",
+        "seller": {
+            "display_name": "Anna",
+            "email": "email@email.com",
+            "id": 1,
+            "profile_picture": null
+        },
+        "seller_id": 1
+    },
 ]
 ```
 
