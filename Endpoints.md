@@ -720,10 +720,6 @@ Status: 200,
 Content-Type: "application/x-www-form-urlencoded",
 Body:
 {
-  "id": 1,
-  "buyer_id": 1,
-  "seller_id": 2,
-  "product_id": 1,
   "rating": 4.0,
   "review": "It is cute. Edit: It shrunk a lot in the wash."
 }
