@@ -680,24 +680,52 @@ Content-Type: "application/json",
 Body:
 [
     {
-      "id": 1,
-      "buyer_id": 1,
-      "seller_id": 2,
-      "product_id": 1,
-      "rating": 5.0,
-      "review": "It is soft."
+        "buyer_id": 3,
+        "id": 2,
+        "product_id": 1,
+        "rating": 5,
+        "review": "This is the perfect little bag for summer! It fits a lot and still looks stylish! I’m so glad I found this!",
+        "seller_id": null
     },
     {
-      "id": 2,
-      "buyer_id": 2,
-      "seller_id": 3,
-      "product_id": 1,
-      "rating": 5.0,
-      "review": "It is colorful."
+        "buyer_id": 4,
+        "id": 3,
+        "product_id": 1,
+        "rating": 3,
+        "review": "I'll start by saying that I was pleased with my bags when they arrived. Shipping was pretty quick, but the packaging was essentially a tarp wrapped around the bags and duct taped. My biggest issue was communication. I ordered 5 bags for myself and my bridesmaids for my upcoming wedding and wanted personalized writing on the bags. Nowhere in the listing did it indicate that there was a character limit, or that I would be upcharged for a larger bag if I exceeded that character limit. I actually used a phrase that is advertised in one of the listing pictures, but was informed there would be an additional surcharge because the writing wouldn't fit. Ultimately, I had to pay an extra $24 for 3 larger bags, but the seller did use the same larger bag for my 2 remaining items for free. Just be aware of this when placing your order.",
+        "seller_id": null
     },
+    {
+        "buyer_id": 5,
+        "id": 4,
+        "product_id": 1,
+        "rating": 4,
+        "review": "Only complaint is that the text is not centered on the bag - is pretty 'left justified'. Otherwise, super adorable product and fast shipping.",
+        "seller_id": null
+    }
 ]
 ```
 
+</details>
+
+<details>
+<summary style="font-size: 18px; font-weight: 500">READ: Get reviews by reviewId: <code>GET /api/reviews/:reviewId</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+[{
+    "buyer_id": 2,
+    "id": 64,
+    "product_id": 1,
+    "rating": 2,
+    "review": "It's very nice",
+    "seller_id": 1
+}]
+```
 </details>
 
 <details>
