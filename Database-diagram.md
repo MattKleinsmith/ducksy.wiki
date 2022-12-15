@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/8968171/206886758-025d4a88-bab7-4b31-a32c-3c499a16f318.png)
+![image](https://user-images.githubusercontent.com/8968171/207935793-99700614-ff86-4a79-aec3-97ae271cf3fd.png)
 
 # Constraints
 
