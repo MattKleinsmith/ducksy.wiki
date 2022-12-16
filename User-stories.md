@@ -1,3 +1,30 @@
+## Search
+
+![image](https://user-images.githubusercontent.com/8968171/208154884-21c9a1b3-e035-4762-bb19-d6aa94329bbd.png)
+
+![image](https://user-images.githubusercontent.com/8968171/208154982-a890d286-cfcd-4a15-bacf-5b226063cb86.png)
+
+As a customer, I want to be able to search for products, so I can find what I'm looking for easily.
+
+Acceptance criteria:
+* Keyword search
+* Multiple keywords accepted
+* Synonyms accepted
+
+---
+
+## Product categories
+
+![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
+
+As a customer, I want to search for products by category, so I can browse through a list of relevant products.
+
+Acceptance criteria:
+* A list of categories with representative images
+* When a user clicks on a category, they see a list of products from that category
+
+---
+
 ## Product list
 
 ![image](https://user-images.githubusercontent.com/8968171/205994518-5622e788-1d09-4f13-b644-9b064cac4521.png)
@@ -53,30 +80,3 @@ Acceptance criteria:
 * A customer is able to rate their purchase
 * A customer is able to describe their purchase
 * A customer is able to include an image for their purchase
-
----
-
-## Search
-
-![image](https://user-images.githubusercontent.com/8968171/208154884-21c9a1b3-e035-4762-bb19-d6aa94329bbd.png)
-
-![image](https://user-images.githubusercontent.com/8968171/208154982-a890d286-cfcd-4a15-bacf-5b226063cb86.png)
-
-As a customer, I want to be able to search for products, so I can find what I'm looking for easily.
-
-Acceptance criteria:
-* Keyword search
-* Multiple keywords accepted
-* Synonyms accepted
-
----
-
-## Product categories
-
-![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
-
-As a customer, I want to search for products by category, so I can browse through a list of relevant products.
-
-Acceptance criteria:
-* A list of categories with representative images
-* When a user clicks on a category, they see a list of products from that category
