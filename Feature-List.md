@@ -3,8 +3,7 @@ Feature list:
 ## 1. User accounts and sessions
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Logged in users are redirected to the landing page.
-* Logged out users are redirected to the landing page.
+* Users are not redirected. They get to stay where they are.
 
 ## 2. Product list
 * Users can view all products with pagination.
