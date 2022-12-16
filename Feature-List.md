@@ -1,10 +1,10 @@
 Feature list:
 
-## Product categories
-* Users can search for products by clicking on categories on the home page.
-
 ## Search
 * Users can use the search bar to search for products by keyword(s).
+
+## Product categories
+* Users can search for products by clicking on categories on the home page.
 
 ## Product list
 * Users can view all products, scrolling down to see more.
