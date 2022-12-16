@@ -349,6 +349,75 @@ Body:
 
 </details>
 
+<details>
+    <summary style="font-size: 18px; font-weight: 500">READ: Get products by keyword: <code>GET /api/products/q=tote&q=leather</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+[
+    {
+        "id": 1,
+        "shop_id": 1,
+        "name": "Tote leather"
+        "price": 112.57,
+        "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
+        "shop_rating": 5.0,
+        "num_shop_ratings": 700,
+        "preview_image": "tree.png"
+    },
+    {
+        "id": 1,
+        "shop_id": 2,
+        "name": "Big tote leather"
+        "price": 7.00,
+        "description": "Hand woven carrot plush."
+        "shop_rating": 5.0,
+        "num_shop_ratings": 100,
+        "preview_image": "carrot_plush.png"
+    }
+]
+```
+
+</details>
+
+<details>
+    <summary style="font-size: 18px; font-weight: 500">READ: Get products by category: <code>GET /api/products/category=bag&category=boyfriend</code></summary><br>
+
+Response
+
+```javascript
+Status: 200,
+Content-Type: "application/json",
+Body:
+[
+    {
+        "id": 1,
+        "shop_id": 1,
+        "name": "Bag"
+        "price": 112.57,
+        "description": "Hand woven with a variety of shades of green to create a one of a kind holiday tree."
+        "shop_rating": 5.0,
+        "num_shop_ratings": 700,
+        "preview_image": "tree.png"
+    },
+    {
+        "id": 1,
+        "shop_id": 2,
+        "name": "Backpack"
+        "price": 7.00,
+        "description": "Hand woven carrot plush."
+        "shop_rating": 5.0,
+        "num_shop_ratings": 100,
+        "preview_image": "carrot_plush.png"
+    }
+]
+```
+
+</details>
 
 <br>
 
@@ -464,7 +533,7 @@ Body:
 <details>
 <summary style="font-size: 18px; font-weight: 500">READ: Get products of category: <code>GET /api/products</code></summary><br>
 
-Params: 
+Params:
 > categories: ['bag', 'gift']
 
 Response
@@ -682,46 +751,7 @@ Body:
 </details>
 
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get reviews of a product: <code>GET /api/products/:product_id/reviews</code></summary><br>
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-[
-    {
-        "buyer_id": 3,
-        "id": 2,
-        "product_id": 1,
-        "rating": 5,
-        "review": "This is the perfect little bag for summer! It fits a lot and still looks stylish! I’m so glad I found this!",
-        "seller_id": null
-    },
-    {
-        "buyer_id": 4,
-        "id": 3,
-        "product_id": 1,
-        "rating": 3,
-        "review": "I'll start by saying that I was pleased with my bags when they arrived. Shipping was pretty quick, but the packaging was essentially a tarp wrapped around the bags and duct taped. My biggest issue was communication. I ordered 5 bags for myself and my bridesmaids for my upcoming wedding and wanted personalized writing on the bags. Nowhere in the listing did it indicate that there was a character limit, or that I would be upcharged for a larger bag if I exceeded that character limit. I actually used a phrase that is advertised in one of the listing pictures, but was informed there would be an additional surcharge because the writing wouldn't fit. Ultimately, I had to pay an extra $24 for 3 larger bags, but the seller did use the same larger bag for my 2 remaining items for free. Just be aware of this when placing your order.",
-        "seller_id": null
-    },
-    {
-        "buyer_id": 5,
-        "id": 4,
-        "product_id": 1,
-        "rating": 4,
-        "review": "Only complaint is that the text is not centered on the bag - is pretty 'left justified'. Otherwise, super adorable product and fast shipping.",
-        "seller_id": null
-    }
-]
-```
-
-</details>
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get reviews by reviewId: <code>GET /api/reviews/:reviewId</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">READ: Get reviews by review id: <code>GET /api/reviews/:reviewId</code></summary><br>
 
 Response
 
@@ -784,42 +814,10 @@ Body:
 
 </details>
 
-<br>
-
-## Review images
-
-<details>
-<summary style="font-size: 18px; font-weight: 500">CREATE: Create an image for a review: <code>POST /api/reviews/:review_id/images</code></summary><br>
-
-Request
-
-```javascript
-Content-Type: "application/json",
-Body:
-{
-    "review_id": 3,
-    "url": "my_tree.png",
-}
-```
 ---
 
-Response
-
-```javascript
-Status: 201,
-Content-Type: "application/json",
-Body:
-{
-  "id": 1,
-  "review_id": 3,
-  "url": "my_tree.png",
-}
-```
-
-</details>
-
 <details>
-<summary style="font-size: 18px; font-weight: 500">READ: Get images of a review: <code>GET /api/reviews/:review_id/images</code></summary><br>
+<summary style="font-size: 18px; font-weight: 500">READ: Get reviews of a product: <code>GET /api/products/:product_id/reviews</code></summary><br>
 
 Response
 
@@ -829,33 +827,32 @@ Content-Type: "application/json",
 Body:
 [
     {
-      "id": 1,
-      "review_id": 1,
-      "url": "tree_review_image.png",
+        "buyer_id": 3,
+        "id": 2,
+        "product_id": 1,
+        "rating": 5,
+        "review": "This is the perfect little bag for summer! It fits a lot and still looks stylish! I’m so glad I found this!",
+        "seller_id": null
     },
     {
-      "id": 2,
-      "review_id": 2,
-      "url": "other_tree_review_image.png",
+        "buyer_id": 4,
+        "id": 3,
+        "product_id": 1,
+        "rating": 3,
+        "review": "I'll start by saying that I was pleased with my bags when they arrived. Shipping was pretty quick, but the packaging was essentially a tarp wrapped around the bags and duct taped. My biggest issue was communication. I ordered 5 bags for myself and my bridesmaids for my upcoming wedding and wanted personalized writing on the bags. Nowhere in the listing did it indicate that there was a character limit, or that I would be upcharged for a larger bag if I exceeded that character limit. I actually used a phrase that is advertised in one of the listing pictures, but was informed there would be an additional surcharge because the writing wouldn't fit. Ultimately, I had to pay an extra $24 for 3 larger bags, but the seller did use the same larger bag for my 2 remaining items for free. Just be aware of this when placing your order.",
+        "seller_id": null
     },
+    {
+        "buyer_id": 5,
+        "id": 4,
+        "product_id": 1,
+        "rating": 4,
+        "review": "Only complaint is that the text is not centered on the bag - is pretty 'left justified'. Otherwise, super adorable product and fast shipping.",
+        "seller_id": null
+    }
 ]
 ```
 
 </details>
 
-<details>
-<summary style="font-size: 18px; font-weight: 500">DELETE: Delete a review's image: <code>DELETE /api/review_images/:review_image_id</code></summary><br>
-
-Response
-
-```javascript
-Status: 200,
-Content-Type: "application/json",
-Body:
-{
-  "message": "Successfully deleted",
-  "statusCode": 200
-}
-```
-
-</details>
+<br>
