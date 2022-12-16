@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/8968171/208154982-a890d286-cfcd-4a15-bacf-5b226063cb86.png)
 
-As a customer, I want to search for products by category, so I can browse a list of relevant products.
+As a customer, I want to search for products by keyword, so I can browse a list of relevant products.
 
 Acceptance criteria:
 * Keyword search
