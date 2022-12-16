@@ -65,3 +65,18 @@ Acceptance criteria:
 * Total
 * Proceed to check out button
 * Order confirmation, with order number
+
+---
+
+## Search
+
+![image](https://user-images.githubusercontent.com/8968171/208154884-21c9a1b3-e035-4762-bb19-d6aa94329bbd.png)
+
+![image](https://user-images.githubusercontent.com/8968171/208154982-a890d286-cfcd-4a15-bacf-5b226063cb86.png)
+
+As a customer, I want to be able to search for products, so I can find what I'm looking for easily.
+
+Acceptance criteria:
+* Keyword search
+* Multiple keywords accepted
+* Synonyms accepted
