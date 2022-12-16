@@ -7,7 +7,7 @@ Feature list:
 * Users can use the search bar to search for products by keyword(s).
 
 ## Product list
-* Users can view all products, with scrolling.
+* Users can view all products, scrolling down to see more.
 * Logged in users can add products to product list, as a seller, via the Shop Manager.
 * Authorized users can update products in product list, as a seller, via the Shop Manager.
 * Authorized users can delete products from product list, as a seller, via the Shop Manager.
