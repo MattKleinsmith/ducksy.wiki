@@ -56,7 +56,13 @@
 | review_id | NOT NULL, FOREIGN KEY |
 | url | NOT NULL |
 
-## purchases
+## orders
+
+| Column | Constraints |
+| --- | ----------- |
+| buyer_id | NOT NULL, FOREIGN KEY |
+
+## order_Details
 
 | Column | Constraints |
 | --- | ----------- |
