@@ -6,7 +6,7 @@ Feature list:
 * Users are not redirected. They get to stay where they are.
 
 ## 2. Product list
-* Users can view all products.
+* Users can view all products, with scrolling.
 * Logged in users can add products to product list.
 * Authorized users can update products in product list.
 * Authorized users can delete products from product list.
