@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/8968171/208154982-a890d286-cfcd-4a15-bacf-5b226063cb86.png)
 
-As a customer, I want to be able to search for products, so I can find what I'm looking for easily.
+As a customer, I want to search for products by category, so I can browse a custom list of products.
 
 Acceptance criteria:
 * Keyword search
@@ -15,7 +15,7 @@ Acceptance criteria:
 
 ![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
 
-As a customer, I want to search for products by category, so I can browse through a list of relevant products.
+As a customer, I want to search for products by category, so I can browse through a list of relevant products, without having to come up with what to search.
 
 Acceptance criteria:
 * A list of categories with representative images
