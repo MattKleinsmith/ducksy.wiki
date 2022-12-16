@@ -12,17 +12,14 @@ Feature list:
 * Authorized users can update products in product list.
 * Authorized users can delete products from product list.
 
-
 ## 3. Product categories
 * Users can search products by clicking on categories
 * Shop owners can categorize their products
-
 
 ## 4. Product details
 * Users can view product details.
 * Authorized users can update product detail.
 * Authorized users can delete product detail.
-
 
 ## 5. Reviews
 * Users can view product reviews.
@@ -35,3 +32,6 @@ Feature list:
 * Users can add products to shopping cart.
 * Users can checkout as guests.
 * Users can checkout as a logged in user.
+
+## 7. Search
+* Users can use the search bar to search by keywords
