@@ -4,7 +4,7 @@ Feature list:
 * Users can search for products by clicking on categories on the home page.
 
 ## Search
-* Users can use the search bar to search for products by keywords.
+* Users can use the search bar to search for products by keyword(s).
 
 ## Product list
 * Users can view all products, with scrolling.
