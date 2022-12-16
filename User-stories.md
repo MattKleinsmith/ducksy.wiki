@@ -11,18 +11,6 @@ Acceptance criteria:
 
 ---
 
-## Product categories
-
-![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
-
-As a customer, I want to search for products by category, so I can browse through a list of relevant products.
-
-Acceptance criteria:
-* A list of categories with representative images
-* When a user clicks on a category, they see a list of products from that category
-
----
-
 ## Product details
 
 ![image](https://user-images.githubusercontent.com/8968171/205996394-9fe20ec3-5a9f-49ac-b9e6-e658562e9dea.png)
@@ -34,21 +22,6 @@ Acceptance criteria:
 * Product name, price, rating, description
 * Reviews
 * Add to cart
-
----
-
-## Reviews
-
-![image](https://user-images.githubusercontent.com/8968171/205997086-1873de6d-75da-475e-9633-f03b587cb4a3.png)
-
-As a shop owner, I want customers to be able to review my products, so other customers can see how good they are, and so I can receive feedback.
-
-As a customer, I want to be able to review the products that purchased and have option to add images to support my statements.
-
-Acceptance criteria:
-* A customer is able to rate their purchase
-* A customer is able to describe their purchase
-* A customer is able to include an image for their purchase
 
 ---
 
@@ -68,6 +41,21 @@ Acceptance criteria:
 
 ---
 
+## Reviews
+
+![image](https://user-images.githubusercontent.com/8968171/205997086-1873de6d-75da-475e-9633-f03b587cb4a3.png)
+
+As a shop owner, I want customers to be able to review my products, so other customers can see how good they are, and so I can receive feedback.
+
+As a customer, I want to be able to review the products that purchased and have option to add images to support my statements.
+
+Acceptance criteria:
+* A customer is able to rate their purchase
+* A customer is able to describe their purchase
+* A customer is able to include an image for their purchase
+
+---
+
 ## Search
 
 ![image](https://user-images.githubusercontent.com/8968171/208154884-21c9a1b3-e035-4762-bb19-d6aa94329bbd.png)
@@ -80,3 +68,15 @@ Acceptance criteria:
 * Keyword search
 * Multiple keywords accepted
 * Synonyms accepted
+
+---
+
+## Product categories
+
+![image](https://user-images.githubusercontent.com/8968171/205996032-663be20c-6a22-443b-a193-81e2440d7d70.png)
+
+As a customer, I want to search for products by category, so I can browse through a list of relevant products.
+
+Acceptance criteria:
+* A list of categories with representative images
+* When a user clicks on a category, they see a list of products from that category
