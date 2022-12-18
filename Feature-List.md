@@ -14,13 +14,14 @@ Feature list:
 
 ## Product details
 * Users can view product details.
+* Logged in users can checkout the product they are viewing immediately.
 * Authorized users can update product details, as a seller, via the Shop Manager.
 
 ## Shopping cart
 * Users can view the shopping cart.
 * Users can add products to shopping cart.
-* Users can checkout as guests. They will be asked to register.
 * Users can checkout as a logged in user.
+* When users checkout as guests, they will be asked to register.
 
 ## User accounts and sessions
 * Users can sign up, log in, and log out.
