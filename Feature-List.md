@@ -1,35 +1,30 @@
-Feature list:
+## Calendar (Login required)
+* Users can create calendars.
+* Users can read calendars.
+* Users can update calendar name and its visibility.
+* Users can delete calendars.
 
-## Search
-* Users can use the search bar to search for products by keyword(s).
+## Event (Login required)
+* Users can create event(s).
+* Users can view all monthly events, scrolling to see previous or future months.
+* Users can update events.
+* Users can delete events.
+* Users can add people for events (bonus).
 
-## Product categories
-* Users can search for products by clicking on categories on the home page.
+## Task (Login required)
+* Users can create tasks.
+* Users can view all monthly tasks, scrolling to see previous or future months.
+* Users can update tasks.
+* Users can delete tasks.
 
-## Product list
-* Users can view all products, scrolling down to see more.
-* Logged in users can add products to product list, as a seller, via the Shop Manager.
-* Authorized users can update products in product list, as a seller, via the Shop Manager.
-* Authorized users can delete products from product list, as a seller, via the Shop Manager.
+## Chat (Login required)
+* Users can create chat messages with contacts.
+* Users can view all chat history.
+* Users can edit a message.
+* Users can delete a message.
 
-## Product details
-* Users can view product details.
-* Logged in users can checkout the product they are viewing immediately.
-* Authorized users can update product details, as a seller, via the Shop Manager.
+## Search (bonus)
+* Users can use the search bar to search for events by keyword(s).
 
-## Shopping cart
-* Users can view the shopping cart.
-* Users can add products to shopping cart.
-* Users can checkout as a logged in user.
-* When users checkout as guests, they will be asked to register.
-
-## User accounts and sessions
-* Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site.
-* Users are not redirected. They get to stay where they are.
-
-## Reviews
-* Users can view product reviews.
-* Authorized users can add review(s). They must have purchased a product.
-* Authorized users can update review(s). They must have purchased a product.
-* Authorized users can delete review(s). They must have purchased a product.
+## Google Map (bonus)
+* Users can add address for the event with Google Map integration.
